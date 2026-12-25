@@ -1,6 +1,7 @@
-package com.dev.lab.aoc.year2026
+package com.dev.lab.aoc2026
 
 import java.io.Reader
+import kotlin.collections.iterator
 
 fun parse(map: Map<String, String>, target: String): String {
     val temp = map[target]
