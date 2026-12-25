@@ -23,7 +23,7 @@ tasks.withType<JavaExec>().configureEach {
 }
 
 application {
-    mainClass = "com.dev.lab.algorithm.MainKt"
+    mainClass = "com.dev.lab.MainKt"
 }
 
 tasks.test {
