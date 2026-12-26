@@ -1,6 +1,11 @@
 package com.dev.lab.algorithm
 
-fun getPartition(total: Int, share: Int, result: MutableList<Int>, action: (List<Int>) -> Unit) {
+fun getPartition(
+    total: Int,
+    share: Int,
+    result: MutableList<Int>,
+    action: (List<Int>) -> Unit
+) {
     if (share == 0) {
         return
     }
@@ -16,7 +21,7 @@ fun getPartition(total: Int, share: Int, result: MutableList<Int>, action: (List
     }
     for (i in 0..total) {
         result.add(i)
-        getPartition(total - i, share - 1, result, action)
+        getPartition( total - i, share - 1, result, action)
         result.removeLast()
     }
 }
