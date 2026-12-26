@@ -1,8 +1,8 @@
 package com.dev.lab
 
-import com.dev.lab.aoc2015.day2
+import com.dev.lab.aoc2015.day3
 
 fun main() {
-     val input = Thread.currentThread().contextClassLoader.getResourceAsStream("aoc2015/day2.txt").reader()
-     day2(input)
+     val input = Thread.currentThread().contextClassLoader.getResourceAsStream("aoc2015/day3.txt").reader()
+     day3(input)
 }
