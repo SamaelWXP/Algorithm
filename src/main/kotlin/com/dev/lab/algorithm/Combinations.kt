@@ -1,5 +1,9 @@
 package com.dev.lab.algorithm
 
+/**
+ * [items]里选n个，n个的和为[target]
+ * @return 返回组合数
+ */
 fun getCombinations(items: List<Int>, target: Int): Int {
     if (items.isEmpty() && target > 0) return 0
     if (target < 0) return 0
@@ -12,6 +16,10 @@ fun getCombinations(items: List<Int>, target: Int): Int {
     return ans
 }
 
+/**
+ * [items]里选n个，n个的和为[target]
+ * @return 返回n的最小值
+ */
 fun getCombinations(items: List<Int>, target: Int, count: Int): Int {
     if (items.isEmpty() && target > 0) return Int.MAX_VALUE
     if (target < 0) return Int.MAX_VALUE
@@ -24,6 +32,10 @@ fun getCombinations(items: List<Int>, target: Int, count: Int): Int {
     return ans
 }
 
+/**
+ * [items]里选n个，n个的和为[target]
+ * @return n == targetCount时，不同的组合数
+ */
 fun getCombinations(items: List<Int>, target: Int, count: Int, targetCount: Int): Int {
     if (items.isEmpty() && target > 0) return 0
     if (target < 0) return 0
